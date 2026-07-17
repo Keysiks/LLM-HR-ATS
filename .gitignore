@@ -1,0 +1,47 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Данные: датасет качается с HuggingFace, в репозитории только sample + ID
+/data/*.csv
+!/data/sample.csv
+!/data/train_500_stratified_ids.csv
+
+# Артефакты прогонов
+/results/
+/logs/
+/embeddings/
+/finetuned_models/
+*.jsonl
+*.log
+
+# Веса моделей
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+*.npy
