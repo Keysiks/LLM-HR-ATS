@@ -100,7 +100,7 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/<user>/jobmatch.git && cd jobmatch
+git clone https://github.com/Keysiks/LLM-HR-ATS.git && cd LLM-HR-ATS
 python -m venv .venv && source .venv/bin/activate
 pip install -e .
 
